@@ -50,11 +50,11 @@ Para reproduzir este ambiente em uma instância em nuvem (ou localmente, ajustan
 
 ## Como Executar
 
-### 1. Obtenha o projeto
+### 1. Clone o repositório
 
-Baixe/extraia os arquivos deste projeto em uma pasta de sua máquina e entre nela pelo terminal:
 ```bash
-cd toshiro-shibakita-main
+git clone https://github.com/joaomjbraga/toshiro-shibakita.git
+cd toshiro-shibakita
 ```
 
 ### 2. Build da imagem do Load Balancer
@@ -91,7 +91,7 @@ curl http://localhost:4500
 
 ---
 
-## 🧹 Comandos Úteis de Gerenciamento
+## Comandos Úteis de Gerenciamento
 
 * **Verificar containers em execução:**
   ```bash
@@ -108,7 +108,7 @@ curl http://localhost:4500
 
 ---
 
-## 🎓 Créditos e Referências
+## Créditos e Referências
 
 * **Instrutor:** Denilson Bonatti
 * **Plataforma de Ensino:** [Digital Innovation One (DIO)](https://dio.me)
